@@ -1,12 +1,29 @@
-- 👋 Hi, I’m @khaledced
-- 👀 I’m interested in IT 
-- 🌱 I’m currently learning IT support, system and network
-- 💞️ I’m looking to collaborate on any interesting project
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# 👋 Hi, I'm Cédric Sawadogo
 
-<!---
-khaledced/khaledced is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+💻 IT Engineer | Networks & Systems | Cybersecurity | Digital**
+
+I'm an IT Engineer specialized in **Computer Networks & Systems**, passionate about technology, cybersecurity, software development, and digital innovation.
+
+ 🛠️ Tech & Tools
+
+* 🌐 Networking — Cisco, TCP/IP, VLAN, Routing, Switching
+* 🔐 Cybersecurity — OWASP, Burp Suite, ZAP
+* 💻 Development — JavaScript, React, Node.js, Firebase
+* ⚙️ Automation — Ansible
+* 🐧 Systems — Linux
+
+ 🚀 Projects
+
+I enjoy building **digital products, web applications, and technology-driven projects** that solve real-world problems.
+
+ 🎯 Currently
+
+Exploring **cybersecurity, network automation, software development & digital innovation**.
+
+ 🤝 Let's Connect
+
+📍 Burkina Faso
+💼 LinkedIn: Cédric Sawadogo
+📧 Email: cedricl.saw@gmail.com
+
+> Build. Learn. Create. Innovate.
