@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Cédric Sawadogo
 
-💻 IT Engineer | Networks & Systems | Cybersecurity | Digital**
+💻 IT Engineer | Networks & Systems | Cybersecurity | Digital
 
 I'm an IT Engineer specialized in **Computer Networks & Systems**, passionate about technology, cybersecurity, software development, and digital innovation.
 
